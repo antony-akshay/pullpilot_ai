@@ -1,6 +1,9 @@
 # pullpilot_ai/config/supabase_client.py
 from supabase import create_client
 import os
+from dotenv import load_dotenv
+
+load_dotenv() 
 
 url = os.getenv("SUPABASE_URL")
 key = os.getenv("SUPABASE_SERVICE_ROLE_KEY")  # or SUPABASE_ANON_KEY if testing
